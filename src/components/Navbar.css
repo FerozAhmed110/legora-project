@@ -1,0 +1,128 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: transparent;
+  border-bottom: 1px solid transparent;
+  transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.navbar--scrolled {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  border-bottom-color: var(--border);
+}
+
+.navbar-inner {
+  max-width: 100%;
+  padding: 0 16px;
+  height: 64px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+
+.navbar-logo {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 400;
+  color: #ffffff;
+  letter-spacing: -0.5px;
+  text-align: center;
+  transition: color 0.3s ease;
+}
+
+.navbar--scrolled .navbar-logo {
+  color: var(--text-heading);
+}
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.navbar-link {
+  font-size: 14px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.8);
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: color 0.15s;
+}
+
+.navbar-link:hover {
+  color: #ffffff;
+}
+
+.navbar--scrolled .navbar-link {
+  color: var(--text-secondary);
+}
+
+.navbar--scrolled .navbar-link:hover {
+  color: var(--text-primary);
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.navbar-login {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.8);
+  padding: 6px 12px;
+  transition: color 0.3s ease;
+}
+
+.navbar-login:hover {
+  color: #ffffff;
+}
+
+.navbar--scrolled .navbar-login {
+  color: var(--text-secondary);
+}
+
+.navbar--scrolled .navbar-login:hover {
+  color: var(--text-primary);
+}
+
+.btn-demo {
+  font-size: 13px;
+  font-weight: 500;
+  color: #0D1016;
+  background: #ffffff;
+  padding: 8px 18px;
+  border-radius: 6px;
+  letter-spacing: 0.1px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.btn-demo:hover {
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.navbar--scrolled .btn-demo {
+  color: #ffffff;
+  background: #0D1016;
+}
+
+.navbar--scrolled .btn-demo:hover {
+  background: #2a2f3a;
+}
+
+@media (max-width: 768px) {
+  .navbar-links {
+    display: none;
+  }
+
+  .navbar-inner {
+    justify-content: space-between;
+    padding: 0 20px;
+  }
+}
