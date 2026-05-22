@@ -27,7 +27,10 @@ export default function Navbar() {
 
         <div className="navbar-actions">
           <a href="#" className="navbar-login">Log in</a>
-          <a href="#" className="btn-demo">Book a demo</a>
+          <a href="#" className="btn-demo">
+            Book a demo
+            <span className="btn-arrow">→</span>
+          </a>
         </div>
       </div>
     </nav>

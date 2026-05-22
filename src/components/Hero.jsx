@@ -19,7 +19,10 @@ export default function Hero() {
         </h1>
         <div className="hero-bottom">
           <p className="hero-sub">Collaborative AI for exceptional lawyers</p>
-          <a href="#" className="btn-primary">Book a demo</a>
+          <a href="#" className="btn-primary">
+            Book a demo
+            <span className="btn-arrow">→</span>
+          </a>
         </div>
       </div>
     </section>
